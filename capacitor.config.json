@@ -1,0 +1,9 @@
+{
+  "appId": "com.mudak.game",
+  "appName": "Мудак",
+  "webDir": "www",
+  "backgroundColor": "#17602f",
+  "android": {
+    "allowMixedContent": false
+  }
+}
